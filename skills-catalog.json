@@ -1,0 +1,212 @@
+{
+  "name": "doublea-codex-skills",
+  "version": "1.0.0",
+  "skill_count": 41,
+  "skills": [
+    {
+      "name": "accessibility",
+      "path": "skills/accessibility",
+      "sha256_tree": "29af65060fe287e7ac9df97529a3c9054be7aa2c0538d1ccb48fdc01421a52a4"
+    },
+    {
+      "name": "agent-design",
+      "path": "skills/agent-design",
+      "sha256_tree": "ceb705c2ed9d1e801348c7e765bfa9632c40b2881238591b2d98dbeaf8daced1"
+    },
+    {
+      "name": "ai-architecture",
+      "path": "skills/ai-architecture",
+      "sha256_tree": "3868a9799112d39ca8619daa588a7e6cbf7239f079e93e1667eaf5b36e7f1d5a"
+    },
+    {
+      "name": "ai-evaluation",
+      "path": "skills/ai-evaluation",
+      "sha256_tree": "f403072788ff51a0a42ad4361f18bf03820ee664e4437ff9c4c2197be25e0ac4"
+    },
+    {
+      "name": "ai-security",
+      "path": "skills/ai-security",
+      "sha256_tree": "daaad752a5c3a5abb2cc170bf9974c861a826390ed04d58b589d78b9a270a007"
+    },
+    {
+      "name": "api-development",
+      "path": "skills/api-development",
+      "sha256_tree": "23d9606c685699ba0cd2dfb6526488a6820858f820dbefb5ee8567df1bff8185"
+    },
+    {
+      "name": "architecture",
+      "path": "skills/architecture",
+      "sha256_tree": "9dec48581a6147798bc1ebd3dd449d675428889255fd66a62628c982ef04a5fe"
+    },
+    {
+      "name": "async-jobs",
+      "path": "skills/async-jobs",
+      "sha256_tree": "46f95d9494997e02c9c3406c8a58caa2b84174aa449f60d501b00d3195d85cd6"
+    },
+    {
+      "name": "backend-development",
+      "path": "skills/backend-development",
+      "sha256_tree": "b88127bb181bd31eb25fc18e2e56c03b8cbf82836f87b5e5445c838261c7f679"
+    },
+    {
+      "name": "browser-qa",
+      "path": "skills/browser-qa",
+      "sha256_tree": "fe6b3d50edf1a7f7eeaa439dc83e33fe6876ea8048d668c55e70f1ae6cca4ac9"
+    },
+    {
+      "name": "cli",
+      "path": "skills/cli",
+      "sha256_tree": "a711c4138450ef4c35c1fe1a574b4a910c035161f6c2d7beefce85829045e308"
+    },
+    {
+      "name": "code-quality",
+      "path": "skills/code-quality",
+      "sha256_tree": "da56957a6a7222c5addd2f34a9ded5c1848021b8a9fb6536fc2844ff8102b93a"
+    },
+    {
+      "name": "concurrency",
+      "path": "skills/concurrency",
+      "sha256_tree": "27fd2caf4dda37225923414e9bc9d5dd1fdf8918affa1b065c2257edacb07fb2"
+    },
+    {
+      "name": "context-engineering",
+      "path": "skills/context-engineering",
+      "sha256_tree": "1c84a308d34aa71d204b31a23f2bdd786d1ad3fbad2aab8ec9125d2b46a1d820"
+    },
+    {
+      "name": "core-orchestrator",
+      "path": "skills/core-orchestrator",
+      "sha256_tree": "3c3d852e95513a074211eeb71188deb4879a547f099a3913787ff5f4947b749c"
+    },
+    {
+      "name": "data-safety",
+      "path": "skills/data-safety",
+      "sha256_tree": "539e95a584c4fd3387049188c71e01c4bd50111935c3ade6fd50e4982c457e57"
+    },
+    {
+      "name": "database-design",
+      "path": "skills/database-design",
+      "sha256_tree": "c20ceaed86d07d99ee0d8a8df665a11e3cdf822dde29d9e2400034f83839325e"
+    },
+    {
+      "name": "debugging",
+      "path": "skills/debugging",
+      "sha256_tree": "1f90985ffb774b7b9a77421d68f1642b465e4ff3a3125a405b207bf2a3a39aee"
+    },
+    {
+      "name": "dependency-management",
+      "path": "skills/dependency-management",
+      "sha256_tree": "58aeb7e91a13a57fa7cfc594f1e1941ea2de48ea89a28bbcfe043731fbb89cd6"
+    },
+    {
+      "name": "design-system",
+      "path": "skills/design-system",
+      "sha256_tree": "cde0b4cbefdb4f59487a5f71227a71d3bf96e1cc7e04adc4c9f2308f1c7b2b59"
+    },
+    {
+      "name": "desktop",
+      "path": "skills/desktop",
+      "sha256_tree": "226ac76905e11a7f19013251da6c8ec645a54b3460077c0aeeb44a3a1341e50c"
+    },
+    {
+      "name": "documentation",
+      "path": "skills/documentation",
+      "sha256_tree": "5bedd75fdcc9f55b6aa78477225f7ce3710de1af3412380f329caaa51bd9e054"
+    },
+    {
+      "name": "event-processing",
+      "path": "skills/event-processing",
+      "sha256_tree": "2782c85de814e077998a65c1cb0bbc8ee46fb0513b47afebd68f8086cc3892a2"
+    },
+    {
+      "name": "final-audit",
+      "path": "skills/final-audit",
+      "sha256_tree": "879213e2ce1b14be932a79551f92f4f2e1b23888f3baf8d3d152962a2fd58bce"
+    },
+    {
+      "name": "frontend-architecture",
+      "path": "skills/frontend-architecture",
+      "sha256_tree": "af528302627ec6a2d4a15ad002ce16cdb2d9cd1d376fca00d1458871e596735d"
+    },
+    {
+      "name": "migrations",
+      "path": "skills/migrations",
+      "sha256_tree": "80d9cbe374ea95b08cad30602719cdb433095c46687e8c18968194bff7412713"
+    },
+    {
+      "name": "mobile",
+      "path": "skills/mobile",
+      "sha256_tree": "e8d48753037eef9f4549389f5fc13ef356ea98b2c28f04c8a1a02d9630813eb8"
+    },
+    {
+      "name": "motion",
+      "path": "skills/motion",
+      "sha256_tree": "5200bc64c0872632dc0579e3971705ef65a2b6a7d0ce8ea5655535d3bda01180"
+    },
+    {
+      "name": "performance",
+      "path": "skills/performance",
+      "sha256_tree": "2800ff51cc0fb863c6fcf53e0057eb070bea8ee0fa9fb23c1c09ff748981ab33"
+    },
+    {
+      "name": "project-analysis",
+      "path": "skills/project-analysis",
+      "sha256_tree": "c049cc13160785b8d08fe75066fa8220b0851fbde0284cf1f7595420a4583134"
+    },
+    {
+      "name": "refactoring",
+      "path": "skills/refactoring",
+      "sha256_tree": "14a7b19baf32e6fd25dec88b02bc91af9ab329bfd6276c87e2e4f3e48da6ef27"
+    },
+    {
+      "name": "release-readiness",
+      "path": "skills/release-readiness",
+      "sha256_tree": "4ae8ae6471305bc9ec9f433bef979b4c989426c75dec117f0f0ded33e905782b"
+    },
+    {
+      "name": "responsive-design",
+      "path": "skills/responsive-design",
+      "sha256_tree": "b3cea585214888782d42ce3d346fb9186e73bb096714f5e9820436dbde6a7762"
+    },
+    {
+      "name": "retrieval",
+      "path": "skills/retrieval",
+      "sha256_tree": "937cb260f546e713df9f10d2cf82bdcf3593422049a949b76f24d8c7ffd01e07"
+    },
+    {
+      "name": "security",
+      "path": "skills/security",
+      "sha256_tree": "c9c96b025b5adda9c70dd4672b1c75efb90d454637483521938b2cc24416146b"
+    },
+    {
+      "name": "state-management",
+      "path": "skills/state-management",
+      "sha256_tree": "debe8a4d81706f8b7210b6f1d0d34bd5c9e23174b257aab5ec619a7468c6cee4"
+    },
+    {
+      "name": "testing",
+      "path": "skills/testing",
+      "sha256_tree": "68302333a17afbf039271b3e91c9a5cfa1b7d698d397f233b56acdee4208f632"
+    },
+    {
+      "name": "tool-integration",
+      "path": "skills/tool-integration",
+      "sha256_tree": "fd6b0139eff7a5231d0bddfea8c420087b0fb5a65adc40612985ececd5acdcc5"
+    },
+    {
+      "name": "ui-design",
+      "path": "skills/ui-design",
+      "sha256_tree": "49900e081eb68a1df9ee2e21a813c2556fda4880f235a9611b709358d6693b2c"
+    },
+    {
+      "name": "ux-writing",
+      "path": "skills/ux-writing",
+      "sha256_tree": "0e192e74d6450380a2877e8be5fa6fa8788ec46a12d2741fa112c315f3d7564d"
+    },
+    {
+      "name": "validation",
+      "path": "skills/validation",
+      "sha256_tree": "d99a989ac392ce43341fef0531e9d3aebdb4295b6783873e28b1bf9436de9e3f"
+    }
+  ]
+}
