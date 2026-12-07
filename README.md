@@ -23,14 +23,14 @@ Every directory under `skills/` is independently installable and contains its ow
 
 ```text
 Use $skill-installer to install:
-https://github.com/YOUR_GITHUB_USERNAME/doublea-codex-skills/tree/main/skills/core-orchestrator
+https://github.com/arshamardalan/doublea-codex-skills/tree/main/skills/core-orchestrator
 ```
 
 ### Recommended first installation
 
 ```text
 Use $skill-installer to install these skills from
-YOUR_GITHUB_USERNAME/doublea-codex-skills:
+arshamardalan/doublea-codex-skills:
 
 skills/core-orchestrator
 skills/project-analysis
