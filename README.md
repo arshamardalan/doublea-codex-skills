@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="DoubleA Codex Skills cover" width="600">
+</p>
+
 # DoubleA Codex Skills
 
 A modular Codex skill pack with **41 self-contained skills**.
